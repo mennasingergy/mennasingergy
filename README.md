@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi, I'm Menna 👋
 
-<!--
-**mennasingergy/mennasingergy** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a software developer based in Cairo, Egypt. I enjoy building practical applications and learning how to make software reliable, useful, and easy to maintain.
 
-Here are some ideas to get you started:
+My recent work explores **backend development**, **software testing**, and **distributed systems**. I learn by building projects with JavaScript and TypeScript, and by experimenting with Python and Flutter.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Featured projects
+
+- **[Ogg to MP3 Converter](https://github.com/mennasingergy/OggToMp3Converter)** — A Colab notebook for converting OGG audio files to MP3.
+- **[Docker Microservices Lab](https://github.com/mennasingergy/Lab7-Docker-Microservices)** — A hands-on setup connecting microservices with MongoDB and NeonDB.
+- **[Kafka with Node.js](https://github.com/mennasingergy/Lab7-Docker-Kafka)** — An introduction to integrating Kafka into a Node.js project.
+- **[Design Patterns Lab](https://github.com/mennasingergy/DesignPatternsLab5)** — TypeScript examples of design patterns for software construction and testing.
+- **[Jest Unit Testing Lab](https://github.com/mennasingergy/UnitTestingLab)** — A basic example of writing tests with Jest.
+
+## Tools I've worked with
+
+**Languages:** JavaScript, TypeScript, Python, Dart  
+**Backend & data:** Node.js, GraphQL, MongoDB, Neon, Prisma  
+**Testing & infrastructure:** Jest, Cypress, Docker, Kafka
+
+I'm continuing to grow through projects and coursework, and I’m especially interested in backend engineering and building well-tested software.
